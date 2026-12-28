@@ -227,4 +227,6 @@ EMBEDDING_MODEL=text-embedding-3-small
 4. **Enterprise Deployment**: Add authentication, rate limiting, and other production features
 5. conside to use mapping knowledge domain
 
-## LicenseMIT License
+## License
+
+MIT; see [LICENSE](./LICENSE)
